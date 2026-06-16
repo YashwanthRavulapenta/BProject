@@ -1,0 +1,1757 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>class Project</title>
+    <style>
+        @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+        .category-card,
+        .product-card {
+            transition: all .4s ease;
+            overflow: hidden;
+            border: none;
+        }
+
+
+        .category-card:hover,
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 1rem 3rem rgba(0, 0, 0, .175);
+        }
+
+        .category-card img,
+        .product-card img {
+            transition: transform .5s ease;
+        }
+
+        .category-card:hover img,
+        .product-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 60px;
+            height: 3px;
+            background: #ffc107;
+            position: absolute;
+            left: 50%;
+            bottom: -10px;
+            transform: translateX(-50%);
+        }
+
+        .btn-custom {
+            transition: .3s;
+        }
+
+        .btn-custom:hover {
+            transform: scale(1.05);
+        }
+
+        .feature-icon {
+            width: 4rem;
+            height: 4rem;
+            border-radius: .75rem;
+        }
+
+        svg {
+            width: 1em;
+            height: 1em;
+        }
+        .card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 1rem 3rem rgba(255,255,255,.15)!important;
+        }
+        ooter a{
+            transition:.3s;
+        }
+
+        footer a:hover{
+            color:#facc15 !important;
+        }
+
+        .btn-outline-warning:hover{
+            transform:translateY(-3px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- headerSection -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+            <div class="container">
+
+                <!-- Logo -->
+                <a class="navbar-brand fw-bold fs-3" href="#">
+                    🌸 Sri Women's Store
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold px-3" href="#">
+                                Sarees
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold px-3" href="#">
+                                One Gram Gold
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold px-3" href="#">
+                                Cart 🛒
+                            </a>
+                        </li>
+
+                        <li class="nav-item ms-lg-2">
+                            <a class="btn btn-outline-dark me-2" href="#">
+                                Login
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="btn btn-dark" href="#">
+                                Register
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- heroSection -->
+    <section class="bg-dark text-white min-vh-100 d-flex align-items-center">
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-6">
+
+                    <span class="badge bg-warning text-dark px-3 py-2 mb-3">
+                        ✨ New Festival Collection 2025
+                    </span>
+
+                    <h1 class="display-3 fw-bold mb-4">
+                        Timeless Beauty <br>
+                        For Every Woman
+                    </h1>
+
+                    <p class="lead mb-4">
+                        Discover premium silk sarees, designer collections,
+                        and elegant one gram gold jewellery crafted to make
+                        every celebration unforgettable.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 mb-5">
+
+                        <a href="#" class="btn btn-warning btn-lg px-4">
+                            Shop Sarees
+                        </a>
+
+                        <a href="#" class="btn btn-outline-light btn-lg px-4">
+                            Explore Jewellery
+                        </a>
+
+                    </div>
+
+                    <div class="row text-center">
+
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning">
+                                500+
+                            </h3>
+                            <p>Products</p>
+                        </div>
+
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning">
+                                1K+
+                            </h3>
+                            <p>Happy Customers</p>
+                        </div>
+
+                        <div class="col-4">
+                            <h3 class="fw-bold text-warning">
+                                24/7
+                            </h3>
+                            <p>Support</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT CAROUSEL -->
+                <div class="col-lg-6">
+
+                    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel"
+                        data-bs-interval="1000" data-bs-pause="false">
+
+                        <div class="carousel-inner rounded-4 shadow-lg">
+
+                            <!-- Silk Saree -->
+                            <div class="carousel-item active">
+                                <div class="ratio ratio-1x1">
+                                    <img src="images/image1.png" class="w-100 h-100 object-fit-cover" alt="Silk Saree">
+                                </div>
+                            </div>
+
+                            <!-- Cotton Saree -->
+                            <div class="carousel-item">
+                                <div class="ratio ratio-1x1">
+                                    <img src="images/image2.png" class="w-100 h-100 object-fit-cover"
+                                        alt="Cotton Saree">
+                                </div>
+                            </div>
+
+                            <!-- Bridal Saree -->
+                            <div class="carousel-item">
+                                <div class="ratio ratio-1x1">
+                                    <img src="images/image4.png" class="w-100 h-100 object-fit-cover"
+                                        alt="Bridal Saree">
+                                </div>
+                            </div>
+
+                            <!-- Necklace -->
+                            <div class="carousel-item">
+                                <div class="ratio ratio-1x1">
+                                    <img src="images/image3.png" class="w-100 h-100 object-fit-cover" alt="Necklace">
+                                </div>
+                            </div>
+
+                            <!-- Bangles -->
+                            <div class="carousel-item">
+                                <div class="ratio ratio-1x1">
+                                    <img src="images/image6.png" class="w-100 h-100 object-fit-cover" alt="Bangles">
+                                </div>
+                            </div>
+
+                            <!-- Earrings -->
+                            <div class="carousel-item">
+                                <div class="ratio ratio-1x1">
+                                    <img src="images/image5.png" class="w-100 h-100 object-fit-cover" alt="Earrings">
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Previous -->
+                        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="prev">
+
+                            <span class="carousel-control-prev-icon"></span>
+
+                        </button>
+
+                        <!-- Next -->
+                        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="next">
+
+                            <span class="carousel-control-next-icon"></span>
+
+                        </button>
+
+                        <!-- Indicators -->
+                        <div class="carousel-indicators">
+
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0"
+                                class="active"></button>
+
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
+
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="5"></button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- cateigorySection -->
+    <section class="py-5 bg-light">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="fw-bold section-title">
+                    Shop By Category
+                </h2>
+
+                <p class="text-muted mt-4">
+                    Choose your favorite collection
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Sarees -->
+                <div class="col-md-6">
+
+                    <div class="card category-card shadow-lg">
+
+                        <img src="categoryImgs/image1.png" class="card-img-top"
+                            style="height:450px;object-fit:cover;">
+
+                        <div class="card-body text-center">
+
+                            <h2 class="fw-bold">
+                                👗 Sarees Collection
+                            </h2>
+
+                            <p class="text-muted">
+                                Silk • Cotton • Bridal • Designer
+                            </p>
+
+                            <a href="#sarees" class="btn btn-dark btn-lg btn-custom">
+                                Explore Sarees
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Gold -->
+
+                <div class="col-md-6">
+
+                    <div class="card category-card shadow-lg">
+
+                        <img src="categoryImgs/image2.png" class="card-img-top" style="height:450px;object-fit:cover;">
+
+                        <div class="card-body text-center">
+
+                            <h2 class="fw-bold">
+                                💎 One Gram Gold
+                            </h2>
+
+                            <p class="text-muted">
+                                Necklaces • Bangles • Earrings
+                            </p>
+
+                            <a href="#gold" class="btn btn-warning btn-lg btn-custom">
+                                Explore Jewellery
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- sareesSection -->
+    <section id="sarees" class="py-5 bg-white">
+
+    <div class="container">
+
+        <!-- Section Header -->
+        <div class="d-flex justify-content-between align-items-center mb-5">
+
+            <div>
+                <h2 class="fw-bold">👗 Trending Sarees</h2>
+                <p class="text-muted mb-0">
+                    Premium collections for weddings, festivals and special occasions
+                </p>
+            </div>
+
+            <a href="#" class="btn btn-outline-dark">
+                View All
+            </a>
+
+        </div>
+
+        <!-- Products -->
+        <div class="row g-4">
+
+            <!-- Product 1 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="sareesImg/image1.png"
+                        class="card-img-top"
+                        style="height:350px;object-fit:cover;"
+                        alt="Kanchipuram Silk Saree">
+
+                    <div class="card-body">
+                        <span class="badge bg-danger">Best Seller</span>
+
+                        <h5 class="mt-2 fw-bold">
+                            Kanchipuram Silk Saree
+                        </h5>
+
+                        <p class="text-muted small">
+                            Wedding Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">
+                                ₹2,999
+                            </h5>
+
+                            <a href="#" class="btn btn-dark">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="sareesImg/image2.png"
+                        class="card-img-top"
+                        style="height:350px;object-fit:cover;"
+                        alt="Banarasi Silk Saree">
+
+                    <div class="card-body">
+                        <span class="badge bg-success">Trending</span>
+
+                        <h5 class="mt-2 fw-bold">
+                            Banarasi Silk Saree
+                        </h5>
+
+                        <p class="text-muted small">
+                            Premium Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">
+                                ₹3,499
+                            </h5>
+
+                            <a href="#" class="btn btn-dark">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="sareesImg/image3.png"
+                        class="card-img-top"
+                        style="height:350px;object-fit:cover;">
+
+                    <div class="card-body">
+                        <span class="badge bg-warning text-dark">
+                            New
+                        </span>
+
+                        <h5 class="mt-2 fw-bold">
+                            Designer Party Wear Saree
+                        </h5>
+
+                        <p class="text-muted small">
+                            Party Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">
+                                ₹2,199
+                            </h5>
+
+                            <a href="#" class="btn btn-dark">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="sareesImg/image4.png"
+                        class="card-img-top"
+                        style="height:350px;object-fit:cover;">
+
+                    <div class="card-body">
+                        <span class="badge bg-info">
+                            Popular
+                        </span>
+
+                        <h5 class="mt-2 fw-bold">
+                            Cotton Handloom Saree
+                        </h5>
+
+                        <p class="text-muted small">
+                            Daily Wear
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">
+                                ₹1,499
+                            </h5>
+
+                            <a href="#" class="btn btn-dark">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="sareesImg/image5.png"
+                        class="card-img-top"
+                        style="height:350px;object-fit:cover;">
+
+                    <div class="card-body">
+                        <span class="badge bg-danger">
+                            Bridal
+                        </span>
+
+                        <h5 class="mt-2 fw-bold">
+                            Bridal Red Silk Saree
+                        </h5>
+
+                        <p class="text-muted small">
+                            Bridal Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">
+                                ₹4,999
+                            </h5>
+
+                            <a href="#" class="btn btn-dark">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="sareesImg/image6.png"
+                        class="card-img-top"
+                        style="height:350px;object-fit:cover;">
+
+                    <div class="card-body">
+                        <span class="badge bg-secondary">
+                            Casual
+                        </span>
+
+                        <h5 class="mt-2 fw-bold">
+                            Georgette Printed Saree
+                        </h5>
+
+                        <p class="text-muted small">
+                            Casual Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">
+                                ₹1,799
+                            </h5>
+
+                            <a href="#" class="btn btn-dark">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="sareesImg/image7.png"
+                        class="card-img-top"
+                        style="height:350px;object-fit:cover;">
+
+                    <div class="card-body">
+                        <span class="badge bg-primary">
+                            Premium
+                        </span>
+
+                        <h5 class="mt-2 fw-bold">
+                            Mysore Silk Saree
+                        </h5>
+
+                        <p class="text-muted small">
+                            Traditional Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">
+                                ₹3,299
+                            </h5>
+
+                            <a href="#" class="btn btn-dark">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm">
+                    <img src="sareesImg/image8.png"
+                        class="card-img-top"
+                        style="height:350px;object-fit:cover;">
+
+                    <div class="card-body">
+                        <span class="badge bg-warning text-dark">
+                            Festival
+                        </span>
+
+                        <h5 class="mt-2 fw-bold">
+                            Embroidered Designer Saree
+                        </h5>
+
+                        <p class="text-muted small">
+                            Festival Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">
+                                ₹2,799
+                            </h5>
+
+                            <a href="#" class="btn btn-dark">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+    <!-- goldSection -->
+    <section id="gold" class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="d-flex justify-content-between align-items-center mb-5">
+
+            <div>
+                <h2 class="fw-bold">
+                    💎 One Gram Gold Collection
+                </h2>
+
+                <p class="text-muted mb-0">
+                    Traditional elegance for every occasion
+                </p>
+            </div>
+
+            <a href="#" class="btn btn-outline-warning">
+                View All
+            </a>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm border-0">
+                    <img src="goldCardImgs/image1.png"
+                        class="card-img-top"
+                        style="height:300px;width:100%;object-fit:cover;"
+                        alt="Temple Lakshmi Necklace">
+
+                    <div class="card-body">
+                        <span class="badge bg-warning text-dark">
+                            Best Seller
+                        </span>
+
+                        <h5 class="mt-3 fw-bold">
+                            Temple Lakshmi Necklace
+                        </h5>
+
+                        <p class="text-muted small">
+                            Bridal Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">₹899</h5>
+
+                            <a href="#" class="btn btn-warning">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm border-0">
+                    <img src="goldCardImgs/image2.png"
+                        class="card-img-top"
+                        style="height:300px;width:100%;object-fit:cover;"
+                        alt="Peacock Haram Set">
+
+                    <div class="card-body">
+                        <span class="badge bg-success">
+                            Trending
+                        </span>
+
+                        <h5 class="mt-3 fw-bold">
+                            Peacock Haram Set
+                        </h5>
+
+                        <p class="text-muted small">
+                            Premium Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">₹1,299</h5>
+
+                            <a href="#" class="btn btn-warning">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm border-0">
+                    <img src="goldCardImgs/image3.png"
+                        class="card-img-top"
+                        style="height:300px;width:100%;object-fit:cover;"
+                        alt="Traditional Bangles Set">
+
+                    <div class="card-body">
+                        <span class="badge bg-primary">
+                            Popular
+                        </span>
+
+                        <h5 class="mt-3 fw-bold">
+                            Traditional Bangles Set
+                        </h5>
+
+                        <p class="text-muted small">
+                            Wedding Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">₹699</h5>
+
+                            <a href="#" class="btn btn-warning">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm border-0">
+                    <img src="goldCardImgs/image4.png"
+                        class="card-img-top"
+                        style="height:300px;width:100%;object-fit:cover;"
+                        alt="Designer Jhumka Earrings">
+
+                    <div class="card-body">
+                        <span class="badge bg-info">
+                            New
+                        </span>
+
+                        <h5 class="mt-3 fw-bold">
+                            Designer Jhumka Earrings
+                        </h5>
+
+                        <p class="text-muted small">
+                            Festive Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">₹399</h5>
+
+                            <a href="#" class="btn btn-warning">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm border-0">
+                    <img src="goldCardImgs/image5.png"
+                        class="card-img-top"
+                        style="height:300px;width:100%;object-fit:cover;"
+                        alt="Antique Choker Necklace">
+
+                    <div class="card-body">
+                        <span class="badge bg-dark">
+                            Exclusive
+                        </span>
+
+                        <h5 class="mt-3 fw-bold">
+                            Antique Choker Necklace
+                        </h5>
+
+                        <p class="text-muted small">
+                            Trending Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">₹799</h5>
+
+                            <a href="#" class="btn btn-warning">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm border-0">
+                    <img src="goldCardImgs/image6.png"
+                        class="card-img-top"
+                        style="height:300px;width:100%;object-fit:cover;"
+                        alt="Bridal Temple Jewellery Set">
+
+                    <div class="card-body">
+                        <span class="badge bg-danger">
+                            Bridal Special
+                        </span>
+
+                        <h5 class="mt-3 fw-bold">
+                            Bridal Temple Jewellery Set
+                        </h5>
+
+                        <p class="text-muted small">
+                            Bridal Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">₹1,499</h5>
+
+                            <a href="#" class="btn btn-warning">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm border-0">
+                    <img src="goldCardImgs/image7.png"
+                        class="card-img-top"
+                        style="height:300px;width:100%;object-fit:cover;"
+                        alt="Coin Necklace Set">
+
+                    <div class="card-body">
+                        <span class="badge bg-secondary">
+                            Traditional
+                        </span>
+
+                        <h5 class="mt-3 fw-bold">
+                            Coin Necklace Set
+                        </h5>
+
+                        <p class="text-muted small">
+                            Traditional Collection
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">₹999</h5>
+
+                            <a href="#" class="btn btn-warning">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="card product-card h-100 shadow-sm border-0">
+                    <img src="goldCardImgs/image8.png"
+                        class="card-img-top"
+                        style="height:300px;width:100%;object-fit:cover;"
+                        alt="Royal Pearl Jhumkas">
+
+                    <div class="card-body">
+                        <span class="badge bg-warning text-dark">
+                            Premium
+                        </span>
+
+                        <h5 class="mt-3 fw-bold">
+                            Royal Pearl Jhumkas
+                        </h5>
+
+                        <p class="text-muted small">
+                            Premium Earrings
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="text-danger mb-0">₹599</h5>
+
+                            <a href="#" class="btn btn-warning">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+  
+    <!-- why u Choose -->
+    <section class="py-5"
+        style="background:linear-gradient(135deg,#1e293b,#0f172a);">
+
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="text-center mb-5">
+
+                <span class="badge bg-warning text-dark px-3 py-2 fs-6">
+                    Why Choose Us
+                </span>
+
+                <h2 class="fw-bold text-white display-5 mt-3">
+                    Experience Fashion With Confidence
+                </h2>
+
+                <p class="text-light fs-5">
+                    Premium sarees and one gram gold jewellery designed
+                    to make every woman feel special.
+                </p>
+
+            </div>
+
+            <!-- Cards -->
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-sm-12 col-md-6 col-lg-3">
+
+                    <div class="card border-0 h-100 shadow-lg text-center"
+                        style="
+                        transition:all .4s ease;
+                        border-radius:20px;">
+
+                        <div class="card-body p-4">
+
+                            <div class="mb-3">
+
+                                <i class="bi bi-truck"
+                                    style="
+                                    font-size:55px;
+                                    color:#facc15;">
+                                </i>
+
+                            </div>
+
+                            <h4 class="fw-bold">
+                                Fast Delivery
+                            </h4>
+
+                            <p class="text-muted">
+
+                                Get your favourite sarees and jewellery
+                                delivered quickly and safely to your doorstep.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-sm-12 col-md-6 col-lg-3">
+
+                    <div class="card border-0 h-100 shadow-lg text-center"
+                        style="
+                        transition:all .4s ease;
+                        border-radius:20px;">
+
+                        <div class="card-body p-4">
+
+                            <div class="mb-3">
+
+                                <i class="bi bi-gem"
+                                    style="
+                                    font-size:55px;
+                                    color:#facc15;">
+                                </i>
+
+                            </div>
+
+                            <h4 class="fw-bold">
+                                Premium Quality
+                            </h4>
+
+                            <p class="text-muted">
+
+                                Carefully selected collections crafted
+                                with elegance and attention to detail.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-sm-12 col-md-6 col-lg-3">
+
+                    <div class="card border-0 h-100 shadow-lg text-center"
+                        style="
+                        transition:all .4s ease;
+                        border-radius:20px;">
+
+                        <div class="card-body p-4">
+
+                            <div class="mb-3">
+
+                                <i class="bi bi-shield-check"
+                                    style="
+                                    font-size:55px;
+                                    color:#facc15;">
+                                </i>
+
+                            </div>
+
+                            <h4 class="fw-bold">
+                                Secure Payments
+                            </h4>
+
+                            <p class="text-muted">
+
+                                Shop confidently with secure and
+                                trusted payment methods.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-sm-12 col-md-6 col-lg-3">
+
+                    <div class="card border-0 h-100 shadow-lg text-center"
+                        style="
+                        transition:all .4s ease;
+                        border-radius:20px;">
+
+                        <div class="card-body p-4">
+
+                            <div class="mb-3">
+
+                                <i class="bi bi-heart-fill"
+                                    style="
+                                    font-size:55px;
+                                    color:#facc15;">
+                                </i>
+
+                            </div>
+
+                            <h4 class="fw-bold">
+                                Customer Love
+                            </h4>
+
+                            <p class="text-muted">
+
+                                Thousands of happy women trust
+                                our products for every occasion.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- reviews section -->
+    <section class="py-5"
+    style="background:linear-gradient(135deg,#fff5f5,#fff8e1);">
+
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="text-center mb-5">
+
+            <span class="badge bg-warning text-dark px-3 py-2 fs-6">
+                Customer Reviews
+            </span>
+
+            <h2 class="fw-bold display-5 mt-3">
+                What Our Customers Say ❤️
+            </h2>
+
+            <p class="text-muted fs-5">
+                Trusted by thousands of happy women across India
+            </p>
+
+        </div>
+
+        <!-- Reviews -->
+        <div class="row g-4">
+
+            <!-- Review 1 -->
+            <div class="col-lg-4">
+
+                <div class="card border-0 shadow-lg h-100 rounded-4">
+
+                    <div class="card-body p-4">
+
+                        <div class="d-flex align-items-center mb-3">
+
+                            <img src="https://i.pravatar.cc/80?img=32"
+                                class="rounded-circle me-3"
+                                width="70"
+                                height="70"
+                                alt="Customer">
+
+                            <div>
+
+                                <h5 class="mb-0 fw-bold">
+                                    Priya Sharma
+                                </h5>
+
+                                <small class="text-muted">
+                                    Hyderabad
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                        <div class="text-warning mb-3 fs-5">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-muted">
+
+                            The saree quality was amazing and exactly
+                            as shown in the pictures. Delivery was
+                            very fast and packaging was excellent.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Review 2 -->
+            <div class="col-lg-4">
+
+                <div class="card border-0 shadow-lg h-100 rounded-4">
+
+                    <div class="card-body p-4">
+
+                        <div class="d-flex align-items-center mb-3">
+
+                            <img src="https://i.pravatar.cc/80?img=25"
+                                class="rounded-circle me-3"
+                                width="70"
+                                height="70"
+                                alt="Customer">
+
+                            <div>
+
+                                <h5 class="mb-0 fw-bold">
+                                    Anjali Reddy
+                                </h5>
+
+                                <small class="text-muted">
+                                    Bengaluru
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                        <div class="text-warning mb-3 fs-5">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-muted">
+
+                            I ordered a one gram gold necklace and
+                            it looked premium. Beautiful design and
+                            worth every rupee.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Review 3 -->
+            <div class="col-lg-4">
+
+                <div class="card border-0 shadow-lg h-100 rounded-4">
+
+                    <div class="card-body p-4">
+
+                        <div class="d-flex align-items-center mb-3">
+
+                            <img src="https://i.pravatar.cc/80?img=47"
+                                class="rounded-circle me-3"
+                                width="70"
+                                height="70"
+                                alt="Customer">
+
+                            <div>
+
+                                <h5 class="mb-0 fw-bold">
+                                    Sneha Patel
+                                </h5>
+
+                                <small class="text-muted">
+                                    Mumbai
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                        <div class="text-warning mb-3 fs-5">
+                            ★★★★★
+                        </div>
+
+                        <p class="text-muted">
+
+                            Beautiful collection and excellent
+                            customer support. I will definitely
+                            shop again.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Statistics -->
+
+        <div class="row mt-5 text-center">
+
+            <div class="col-md-3">
+
+                <h2 class="fw-bold text-danger">
+                    10K+
+                </h2>
+
+                <p class="text-muted">
+                    Happy Customers
+                </p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h2 class="fw-bold text-danger">
+                    500+
+                </h2>
+
+                <p class="text-muted">
+                    Premium Products
+                </p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h2 class="fw-bold text-danger">
+                    4.9★
+                </h2>
+
+                <p class="text-muted">
+                    Average Rating
+                </p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h2 class="fw-bold text-danger">
+                    24/7
+                </h2>
+
+                <p class="text-muted">
+                    Customer Support
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+
+    <section class="py-5"
+    style="background:linear-gradient(135deg,#7B1FA2,#C2185B,#F9A825);">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="text-center text-white">
+
+                    <!-- Main Icon -->
+                    <div class="mb-4">
+
+                        <i class="bi bi-envelope-paper-heart-fill"
+                            style="font-size:70px;">
+                        </i>
+
+                    </div>
+
+                    <!-- Heading -->
+                    <h2 class="fw-bold display-5">
+
+                        Stay Updated With Our Latest Collections
+
+                    </h2>
+
+                    <p class="lead mt-3 mb-4">
+
+                        Subscribe to receive exclusive offers,
+                        new arrivals, festive collections,
+                        and special discounts directly in your inbox.
+
+                    </p>
+
+                    <!-- Form -->
+                    <form>
+
+                        <div class="input-group input-group-lg shadow">
+
+                            <span class="input-group-text bg-white border-0">
+
+                                <i class="bi bi-envelope-fill text-danger"></i>
+
+                            </span>
+
+                            <input
+                                type="email"
+                                class="form-control border-0"
+                                placeholder="Enter your email address">
+
+                            <button
+                                class="btn btn-dark px-4"
+                                type="submit">
+
+                                <i class="bi bi-send-fill me-2"></i>
+
+                                Subscribe
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                    <!-- Features -->
+
+                    <div class="row mt-5 text-center">
+
+                        <div class="col-md-4">
+
+                            <i class="bi bi-tags-fill fs-1 text-warning"></i>
+
+                            <h6 class="mt-2">
+                                Exclusive Offers
+                            </h6>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <i class="bi bi-gem fs-1 text-warning"></i>
+
+                            <h6 class="mt-2">
+                                Premium Jewellery
+                            </h6>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <i class="bi bi-bag-heart-fill fs-1 text-warning"></i>
+
+                            <h6 class="mt-2">
+                                Latest Sarees
+                            </h6>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+
+
+    <!-- footerSection -->
+    <footer
+    class="pt-5 pb-3 text-white"
+    style="
+    background:linear-gradient(
+    135deg,
+    #0f172a,
+    #111827,
+    #1f2937
+    );">
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <!-- Brand Section -->
+
+            <div class="col-lg-4">
+
+                <h2 class="fw-bold text-warning">
+
+                    <i class="bi bi-gem me-2"></i>
+
+                    Sri Fashion
+
+                </h2>
+
+                <p class="text-light mt-4">
+
+                    Premium sarees and one gram gold jewellery
+                    designed for women who love elegance,
+                    tradition and luxury.
+
+                </p>
+
+                <div class="d-flex gap-3 mt-4">
+
+                    <a href="#"
+                        class="btn btn-outline-warning rounded-circle">
+
+                        <i class="bi bi-instagram"></i>
+
+                    </a>
+
+                    <a href="#"
+                        class="btn btn-outline-warning rounded-circle">
+
+                        <i class="bi bi-facebook"></i>
+
+                    </a>
+
+                    <a href="#"
+                        class="btn btn-outline-warning rounded-circle">
+
+                        <i class="bi bi-youtube"></i>
+
+                    </a>
+
+                    <a href="#"
+                        class="btn btn-outline-warning rounded-circle">
+
+                        <i class="bi bi-whatsapp"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Shop -->
+
+            <div class="col-lg-2 col-md-6">
+
+                <h5 class="text-warning mb-4">
+
+                    Shop
+
+                </h5>
+
+                <ul class="list-unstyled">
+
+                    <li class="mb-3">
+                        <a href="#sarees"
+                            class="text-decoration-none text-light">
+
+                            Silk Sarees
+
+                        </a>
+                    </li>
+
+                    <li class="mb-3">
+                        <a href="#sarees"
+                            class="text-decoration-none text-light">
+
+                            Bridal Sarees
+
+                        </a>
+                    </li>
+
+                    <li class="mb-3">
+                        <a href="#gold"
+                            class="text-decoration-none text-light">
+
+                            One Gram Gold
+
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Company -->
+
+            <div class="col-lg-2 col-md-6">
+
+                <h5 class="text-warning mb-4">
+
+                    Company
+
+                </h5>
+
+                <ul class="list-unstyled">
+
+                    <li class="mb-3">
+                        <a href="#"
+                            class="text-decoration-none text-light">
+
+                            About Us
+
+                        </a>
+                    </li>
+
+                    <li class="mb-3">
+                        <a href="#"
+                            class="text-decoration-none text-light">
+
+                            Contact
+
+                        </a>
+                    </li>
+
+                    <li class="mb-3">
+                        <a href="#"
+                            class="text-decoration-none text-light">
+
+                            Careers
+
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div class="col-lg-4">
+
+                <h5 class="text-warning mb-4">
+
+                    Contact Information
+
+                </h5>
+
+                <div class="mb-3">
+
+                    <i class="bi bi-geo-alt-fill text-warning me-2"></i>
+
+                    Hyderabad, Telangana, India
+
+                </div>
+
+                <div class="mb-3">
+
+                    <i class="bi bi-telephone-fill text-warning me-2"></i>
+
+                    +91 98765 43210
+
+                </div>
+
+                <div class="mb-3">
+
+                    <i class="bi bi-envelope-fill text-warning me-2"></i>
+
+                    support@srifashion.com
+
+                </div>
+
+                <div>
+
+                    <i class="bi bi-clock-fill text-warning me-2"></i>
+
+                    Mon - Sat : 9AM - 8PM
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Premium Divider -->
+
+        <hr
+            class="my-5"
+            style="
+            border:0;
+            height:1px;
+            background:linear-gradient(
+            to right,
+            transparent,
+            #facc15,
+            transparent
+            );">
+
+        <!-- Bottom -->
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+
+                <p class="mb-0 text-secondary">
+
+                    © 2025 Sri Fashion.
+                    Crafted with elegance.
+
+                </p>
+
+            </div>
+
+            <div class="col-md-6 text-md-end">
+
+                <a href="#"
+                    class="text-decoration-none text-secondary me-3">
+
+                    Privacy Policy
+
+                </a>
+
+                <a href="#"
+                    class="text-decoration-none text-secondary me-3">
+
+                    Terms
+
+                </a>
+
+                <a href="#"
+                    class="text-decoration-none text-secondary">
+
+                    Refund Policy
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </footer>
+
+
+</body>
+</html>
